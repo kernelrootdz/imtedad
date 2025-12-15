@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>كراسة شرح تشغيلية وتنظيمية - منصة إمتداد</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap');
+
+        :root {
+            --primary-color: #0f2d4a; /* لون مستوحى من اللوجو - كحلي */
+            --secondary-color: #d87c28; /* لون مستوحى من اللوجو - برتقالي/ذهبي */
+            --bg-color: #f9f9f9;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 40px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+        }
+
+        .logo {
+            max-width: 200px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .company-name {
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Section Styles */
+        .section {
+            margin-bottom: 30px;
+            page-break-inside: avoid; /* لمنع قص الفقرات عند الطباعة */
+        }
+
+        .section-title {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-size: 18px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title span {
+            background: var(--secondary-color);
+            color: white;
+            width: 25px;
+            height: 25px;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            margin-left: 10px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-right: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            position: relative;
+        }
+
+        li:before {
+            content: "•";
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 20px;
+            position: absolute;
+            right: -20px;
+            top: -2px;
+        }
+
+        .sub-list {
+            padding-right: 20px;
+            margin-top: 5px;
+        }
+
+        .sub-list li:before {
+            content: "-";
+            font-size: 14px;
+            top: 0;
+        }
+
+        /* Grid for Layout */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .box {
+            border: 1px solid #eee;
+            padding: 15px;
+            border-radius: 5px;
+            background: #fafafa;
+        }
+
+        .box h3 {
+            color: var(--primary-color);
+            margin-top: 0;
+            font-size: 16px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        @media print {
+            body { padding: 0; background: white; }
+            .container { box-shadow: none; border: none; padding: 20px; width: 100%; max-width: 100%; }
+            .section { page-break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="unnamed.jpg" alt="Appcomtech Logo" class="logo">
+        <h1>كراسة شرح تشغيلية وتنظيمية</h1>
+        <div class="subtitle">منصة وموقع إمتداد للتدريب والتطبيق العملي</div>
+        <br>
+        <div class="company-name">إعداد وتقديم: مؤسسة التطبيقات المبرمجة للاتصالات وتقنية المعلومات</div>
+        <p style="font-size: 14px; margin-top: 5px;"><strong>نطاق العمل:</strong> التدريب – التطبيق العملي – التأهيل لسوق العمل</p>
+    </header>
+
+    <div class="section">
+        <div class="section-title"><span>1</span> التعريف بالمنصة</div>
+        <p><strong>إمتداد:</strong> هي منصة إلكترونية تعليمية وتطبيقية تعمل بنظام Online to Offline (O2O)، حيث تُمكّن المتدربين من:</p>
+        <ul>
+            <li>التعلم عبر الموقع الإلكتروني.</li>
+            <li>الانتقال إلى تطبيق عملي منظم لدى مؤسسات شريكة.</li>
+            <li>الحصول على شهادة موثقة بعد إتمام المتطلبات.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>2</span> مكونات النظام الأساسية</div>
+        <div class="grid-2">
+            <div class="box">
+                <h3>1. الموقع الإلكتروني (Web Platform)</h3>
+                <ul>
+                    <li>بوابة التسجيل.</li>
+                    <li>استعراض الدورات.</li>
+                    <li>لوحة تحكم المتدرب.</li>
+                    <li>لوحة تحكم المؤسسة الشريكة.</li>
+                    <li>نظام الشهادات ونظام الدفع الإلكتروني.</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>2. الأطراف المعتمدة</h3>
+                <ul>
+                    <li>المتدرب.</li>
+                    <li>شركة إمتداد (المنصة).</li>
+                    <li>المؤسسة الشريكة (جهة التطبيق العملي).</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>3</span> طريقة الدخول والتسجيل</div>
+        <div class="grid-2">
+            <div class="box">
+                <h3>أولاً: تسجيل المتدرب</h3>
+                <ul>
+                    <li>إنشاء حساب باستخدام (رقم الجوال، البريد الإلكتروني).</li>
+                    <li>توثيق الحساب (OTP).</li>
+                    <li>استكمال الملف الشخصي (الاسم، المؤهل، المدينة، الاهتمامات المهنية).</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>ثانياً: تسجيل المؤسسة الشريكة</h3>
+                <ul>
+                    <li>تقديم طلب شراكة.</li>
+                    <li>إدخال بيانات المنشأة.</li>
+                    <li>اعتماد الحساب من إدارة إمتداد.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>4</span> مراحل التعلم في منصة إمتداد</div>
+        <ul>
+            <li><strong>المرحلة الأولى (التعلم الإلكتروني):</strong> دراسة محتوى الدورة، حضور الدروس، واجتياز التقييمات.</li>
+            <li><strong>المرحلة الثانية (التأهيل للتطبيق):</strong> التأكد من إكمال الدورة وتحقيق المتطلبات، ثم فتح باب التقديم للتطبيق العملي.</li>
+            <li><strong>المرحلة الثالثة (التطبيق العملي Offline):</strong> انتقال المتدرب لجهة التطبيق، تنفيذ المهام، والمتابعة الدورية.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>5</span> تنظيم التطبيق العملي (O2O)</div>
+        <p><strong>إطار العمل:</strong> مدة محددة، مهام واضحة، مشرف من المؤسسة، وتقارير دورية.</p>
+        <div class="grid-2">
+            <div class="box">
+                <h3>دور المتدرب</h3>
+                <ul>
+                    <li>الالتزام بالحضور.</li>
+                    <li>تنفيذ المهام والالتزام بالأنظمة.</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>دور المؤسسة الشريكة</h3>
+                <ul>
+                    <li>توفير بيئة تطبيق.</li>
+                    <li>الإشراف والتوجيه وتسجيل الحضور.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="box" style="margin-top: 10px;">
+            <h3>دور شركة إمتداد</h3>
+            <ul>
+                <li>تنظيم العملية، المتابعة الإدارية، وتوثيق النتائج.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>6</span> نظام التواصل بين الأطراف</div>
+        <ul>
+            <li><strong>وسائل التواصل:</strong> رسائل داخل المنصة، إشعارات رسمية، نماذج تقارير إلكترونية.</li>
+            <li><strong>الضوابط:</strong> التواصل يتم عبر المنصة فقط، جميع الرسائل موثقة، ويمنع التواصل الخارجي المباشر إلا بموافقة.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>7</span> الشهادات المعتمدة</div>
+        <div class="grid-2">
+            <div class="box">
+                <h3>شروط الحصول على الشهادة</h3>
+                <ul>
+                    <li>إكمال الدورة التعليمية.</li>
+                    <li>إتمام التطبيق العملي.</li>
+                    <li>استيفاء المتطلبات الإدارية.</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>خصائص الشهادة</h3>
+                <ul>
+                    <li>شهادة رقمية برقم تحقق فريد.</li>
+                    <li>تحتوي على QR Code.</li>
+                    <li>توضح: اسم المتدرب، الدورة، جهة التطبيق، وتاريخ الإصدار.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>8</span> نظام التحقق من الشهادة (Online Verification)</div>
+        <ul>
+            <li>صفحة تحقق عامة تتيح إدخال رقم الشهادة أو مسح الـ QR Code.</li>
+            <li>تعرض النظام: حالة الشهادة، البيانات الأساسية، وجهة الإصدار.</li>
+            <li><strong>المميزات:</strong> يمنع التزوير ومعتمد للاستخدام المهني.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>9</span> الدفع الإلكتروني (وفق النظام السعودي)</div>
+        <ul>
+            <li><strong>وسائل الدفع:</strong> مدى، البطاقات الائتمانية، Apple Pay، STC Pay، التحويل البنكي للمؤسسات.</li>
+            <li><strong>الامتثال:</strong> الربط مع بوابة مرخصة، الامتثال لأنظمة البنك المركزي وحماية المستهلك، وإصدار فواتير إلكترونية.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>10</span> الحوكمة وحماية الحقوق</div>
+        <ul>
+            <li>حفظ بيانات المتدربين وحماية بيانات المؤسسات.</li>
+            <li>توثيق جميع العمليات.</li>
+            <li>منع استخدام البيانات خارج نطاق المنصة.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>11</span> القيمة المضافة لمنصة إمتداد</div>
+        <div class="grid-2">
+            <div class="box">
+                <h3>للمتدرب</h3>
+                <ul>
+                    <li>مسار واضح، تطبيق حقيقي، وشهادة موثقة.</li>
+                </ul>
+            </div>
+            <div class="box">
+                <h3>للمؤسسة الشريكة</h3>
+                <ul>
+                    <li>تنظيم التدريب، تقليل الجهد، وتوثيق رسمي.</li>
+                </ul>
+            </div>
+        </div>
+        <br>
+        <div class="box">
+            <h3>لشركة إمتداد</h3>
+            <ul>
+                <li>منصة قابلة للتوسع، شراكات استراتيجية، ونموذج عمل مستدام.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title"><span>12</span> الخلاصة</div>
+        <p style="text-align: center; font-size: 18px; font-weight: bold; color: var(--primary-color);">
+            "إمتداد هي منصة تنظيمية وتشغيلية تهدف إلى ربط التعلم بالتطبيق العملي ضمن إطار منظم، موثق، وقابل للتحقق."
+        </p>
+    </div>
+
+    <footer>
+        www.appcomtech.com | مؤسسة التطبيقات المبرمجة للاتصالات وتقنية المعلومات
+    </footer>
+</div>
+
+</body>
+</html>
